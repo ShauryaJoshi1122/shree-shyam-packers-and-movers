@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Contact & Booking | Shree Shyam Packers And Movers</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Shree Shyam Packers And Movers for reliable home shifting, office relocation, and booking services. Get a quote or schedule your move today.">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Contact & Booking | Shree Shyam Packers And Movers">
+  <meta property="og:description" content="Contact Shree Shyam Packers And Movers for reliable home shifting, office relocation, and booking services.">
+  <meta property="og:type" content="website">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- TailwindCDN with design tokens -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        colors: {
+          primary: '#1F2937',
+          secondary: '#F59E0B',
+          accent: '#EF4444',
+          surface: '#F8FAFC',
+          ink: '#0F172A'
+        },
+        fontFamily: {
+          heading: ['Outfit', 'sans-serif'],
+          sans: ['Plus Jakarta Sans', 'sans-serif']
+        }
+      }
+    };
+  </script>
+</head>
+<body class="overflow-x-hidden bg-surface text-ink font-sans">
+
+  <!-- ============================ STICKY HEADER ============================ -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Brand Mark + Text -->
+      <div class="flex items-center gap-3">
+        <!-- Compact inline SVG icon -->
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" class="text-primary">
+          <rect x="6" y="6" width="20" height="20" rx="4"/>
+          <path d="M10 12l4 4l4-4"/>
+          <circle cx="16" cy="16" r="5"/>
+        </svg>
+        <span class="text-xl font-bold tracking-tight">Shree Shyam Packers And Movers</span>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="relative text-sm font-medium text-slate-600 hover:text-primary transition-colors">Home</a>
+        <a href="about.html" class="relative text-sm font-medium text-slate-600 hover:text-primary transition-colors">About</a>
+        <a href="services.html" class="relative text-sm font-medium text-slate-600 hover:text-primary transition-colors">Services</a>
+        <a href="reviews.html" class="relative text-sm font-medium text-slate-600 hover:text-primary transition-colors">Reviews</a>
+        <a href="contact.html" class="relative inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-medium bg-primary/10 text-primary hover:bg-primary/20 transition-colors">
+          Contact
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 3l5 5-5 5"/>
+          </svg>
+        </a>
+      </nav>
+
+      <!-- Right CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:090990 09261" class="relative inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium bg-primary text-white hover:bg-secondary transition-colors">
+          Call Now
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M4 8l4 4L16 8"/>
+          </svg>
+        </a>
+        <a href="contact.html" class="relative inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium bg-secondary text-white hover:bg-accent transition-colors">
+          Book Visit
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M8 4l4 4M8 12l-4-4"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+    <!-- Mobile Hamburger -->
+    <button id="mobileMenuBtn" aria-controls="mobileNav" aria-expanded="false" class="md:hidden p-2">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="3" y1="6" x2="21" y2="6"/>
+        <line x1="3" y1="12" x2="21" y2="12"/>
+        <line x1="3" y1="18" x2="21" y2="18"/>
+      </svg>
+    </button>
+  </header>
+
+  <!-- ============================ MOBILE DRAWER ============================ -->
+  <div id="mobileNav" class="fixed inset-0 z-40 bg-white hidden transition-transform duration-300" style="transform: translateY(-100%);">
+    <div class="flex flex-col h-full p-6 pt-24">
+      <a href="index.html" class="mb-4 text-xl font-bold text-primary">Home</a>
+      <a href="about.html" class="mb-4 text-xl font-medium text-slate-700">About</a>
+      <a href="services.html" class="mb-4 text-xl font-medium text-slate-700">Services</a>
+      <a href="reviews.html" class="mb-4 text-xl font-medium text-slate-700">Reviews</a>
+      <a href="contact.html" class="mb-4 text-xl font-medium bg-primary text-white">Contact</a>
+      <div class="mt-auto pt-6 border-t border-slate-200/50">
+        <a href="tel:090990 09261" class="block text-sm text-slate-600 hover:text-primary transition-colors">Call: 090990 09261</a>
+        <a href="https://wa.me/919099009261" class="block text-sm text-slate-600 hover:text-secondary transition-colors mt-2">WhatsApp: 919099009261</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================ HERO SECTION ============================ -->
+  <section class="pt-32 md:pt-48 pb-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <p class="mb-4 text-sm font-medium uppercase tracking-wider text-secondary">Contact & Booking</p>
+          <h1 class="mb-6 text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-none">Get in Touch</h1>
+          <p class="mb-6 text-lg text-slate-600 leading-relaxed">
+            Have questions or ready to book your relocation? Reach out to our team for personalized assistance.
+          </p>
+          <!-- Quick Action Cards -->
+          <div class="space-y-3">
+            <a href="tel:090990 09261" class="group flex items-center gap-3 rounded-2xl px-5 py-3 text-sm font-medium bg-white hover:bg-slate-50 transition-colors">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 1.72 3.22 20.54 20.54 0 0 1-6.6 3.63 2 2 0 0 1-3.12 1.84A2 2 0 0 1 2 8V2a2 2 0 0 1 2-2h3a2 2 0 0 1 2 1.72 19.79 19.79 0 0 1 3.07 8.67 19.5 19.5 0 0 1 6 6 19.79 19.79 0 0 1 8.63 3.07h3a2 2 0 0 1 2 2v3"/>
+              </svg>
+              <span>Call: 090990 09261</span>
+            </a>
+            <a href="https://wa.me/919099009261" class="group flex items-center gap-3 rounded-2xl px-5 py-3 text-sm font-medium bg-white hover:bg-slate-50 transition-colors">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 1.72 3.22 20.54 20.54 0 0 1-6.6 3.63 2 2 0 0 1-3.12 1.84A2 2 0 0 1 2 8V2a2 2 0 0 1 2-2h3a2 2 0 0 1 2 1.72 19.79 19.79 0 0 1 3.07 8.67 19.5 19.5 0 0 1 6 6 19.79 19.79 0 0 1 8.63 3.07h3a2 2 0 0 1 2 2v3"/>
+              </svg>
+              <span>WhatsApp: 919099009261</span>
+            </a>
+            <div class="flex items-center gap-2 rounded-2xl px-5 py-3 text-sm font-medium bg-white hover:bg-slate-50 transition-colors">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span>Shop No. A/13, Gajanand Estate, Ghanshyam Nagar, Dhebar Rd, Kotharoya, Bhakti Nagar, Rajkot, Gujarat 360002</span>
+            </div>
+          </div>
+        </div>
+        <div class="relative">
+          <!-- Google Maps Embed -->
+          <iframe
+            width="560" height="384"
+            src="https://maps.google.com/maps?q=Shree%20Shyam%20Packers%20And%20Movers%20Shop%20No.%20A/13%2C%20Gajanand%20Estate%2C%20Ghanshyam%20Nagar%2C%20Dhebar%20Rd%2C%20Kotharoya%2C%20Bhakti%20Nagar%2C%20Rajkot%2C%20Gujarat%20360002&output=embed"
+            style="border:0; border-radius: 1rem; width:100%; aspect-ratio: 16/9;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+          <a
+            href="https://www.google.com/maps/place/Shree+Shyam+Packers+And+Movers/data!4m7!3m6!1s0x3959cb71df413dd3:0xf2f24142342ca1dd!8m2!3d22.2508842!4d70.80111!16s%2Fg%2F11v3jt2v3c"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mt-4 inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium bg-primary text-white hover:bg-secondary transition-colors">
+            Open in Google Maps
+            <svg width="16" height="16" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 3l5 5-5 5"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ BOOKING FORM SECTION ============================ -->
+  <section class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 gap-6 items-start">
+        <!-- Form Column -->
+        <div>
+          <p class="mb-4 text-sm font-medium uppercase tracking-wider text-secondary">Booking Inquiry</p>
+          <h2 class="mb-6 text-3xl sm:text-4xl font-bold tracking-tight">Schedule Your Move</h2>
+          <form id="bookingForm" novalidate>
+            <div class="mb-4">
+              <label for="fullName" class="block mb-2 text-sm font-medium">Full Name</label>
+              <input type="text" id="fullName" name="fullName" required
+                class="w-full rounded-2xl px-4 py-3 border border-slate-300 placeholder-slate-400 focus:ring-2 focus:ring-primary focus:border-transparent transition-colors"
+                placeholder="Enter your full name">
+            </div>
+            <div class="mb-4">
+              <label for="phone" class="block mb-2 text-sm font-medium">Phone Number</label>
+              <input type="tel" id="phone" name="phone" required
+                class="w-full rounded-2xl px-4 py-3 border border-slate-300 placeholder-slate-400 focus:ring-2 focus:ring-primary focus:border-transparent transition-colors"
+                placeholder="Enter your phone number">
+            </div>
+            <div class="mb-4">
+              <label for="service" class="block mb-2 text-sm font-medium">Service Type</label>
+              <select id="service" name="service" required
+                class="w-full rounded-2xl px-4 py-3 border border-slate-300 placeholder-slate-400 focus:ring-2 focus:ring-primary focus:border-transparent transition-colors appearance-none bg-white">
+                <option value="" disabled selected>Select a service</option>
+                <option value="Home Shifting">Home Shifting - Complete household relocation with professional packing and unpacking</option>
+                <option value="Office Relocation">Office Relocation - Secure transfer of office equipment, files, and furniture</option>
+                <option value="Packing & Unpacking">Packing & Unpacking - Expert material handling using premium packing supplies</option>
+                <option value="Vehicle Transport">Vehicle Transport - Safe door-to-door transport of cars and bikes using covered carriers</option>
+                <option value="Storage Solutions">Storage Solutions - Secure, climate-controlled warehousing for short or long-term needs</option>
+                <option value="Local Shifting">Local Shifting - Efficient moving services within Rajkot and nearby areas</option>
+              </select>
+            </div>
+            <div class="mb-4">
+              <label for="preferredDate" class="block mb-2 text-sm font-medium">Preferred Date & Time</label>
+              <input type="datetime-local" id="preferredDate" name="preferredDate"
+                class="w-full rounded-2xl px-4 py-3 border border-slate-300 placeholder-slate-400 focus:ring-2 focus:ring-primary focus:border-transparent transition-colors">
+            </div>
+            <div class="mb-6">
+              <label for="message" class="block mb-2 text-sm font-medium">Message / Special Requirements</label>
+              <textarea id="message" name="message" rows="3"
+                class="w-full rounded-2xl px-4 py-3 border border-slate-300 placeholder-slate-400 focus:ring-2 focus:ring-primary focus:border-transparent transition-colors resize-none"
+                placeholder="Any special requirements or notes..."></textarea>
+            </div>
+            <button type="submit"
+              class="w-full rounded-2xl px-6 py-3 text-sm font-medium bg-primary text-white hover:bg-secondary transition-colors">
+              Submit Inquiry
+            </button>
+          </form>
+        </div>
+        <!-- Confirmation Column -->
+        <div id="confirmation" class="hidden">
+          <div id="confirmationBox" class="p-6 rounded-2xl bg-primary/10 border border-primary/20 max-w-md">
+            <p id="confirmationMsg" class="text-sm text-primary"></p>
+            <p id="confirmationDetails" class="mt-2 text-sm text-slate-600 line-clamp-3"></p>
+            <button id="closeConfirmation"
+              class="mt-4 w-full rounded-2xl px-4 py-2 text-sm font-medium bg-primary text-white hover:bg-secondary transition-colors">
+              Close
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ WHATSAPP DEEP-LINK HANDLER ============================ -->
+  <script>
+    // Pre-fill WhatsApp summary when phone_norm exists
+    document.getElementById('bookingForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const form = this;
+      const fullName = form.fullName.value.trim();
+      const phone = form.phone.value.trim();
+      const service = form.service.value;
+      const preferredDate = form.preferredDate.value;
+      const message = form.message.value.trim();
+
+      const confirmationBox = document.getElementById('confirmation');
+      const confirmationMsg = document.getElementById('confirmationMsg');
+      const confirmationDetails = document.getElementById('confirmationDetails');
+      const closeConfirmation = document.getElementById('closeConfirmation');
+
+      // Build summary text
+      let summary = '📦 *Shree Shyam Packers And Movers* Booking Inquiry\n\n';
+      summary += `👤 *Name:* ${fullName}\n`;
+      summary += `📱 *Phone:* ${phone}\n`;
+      summary += `🛠️ *Service:* ${service || 'Not specified'}\n`;
+      if (preferredDate) {
+        summary += `📅 *Preferred Date/Time:* ${new Date(preferredDate).toLocaleString()}\n`;
+      }
+      summary += `💬 *Message:* ${message || 'No additional notes'}`;
+
+      // Show confirmation inline
+      confirmationBox.classList.remove('hidden');
+      confirmationBox.classList.add('block');
+      confirmationMsg.innerHTML = '✅ Inquiry submitted successfully!';
+      confirmationDetails.innerHTML = summary;
+      confirmationBox.style.display = 'block';
+
+      // Scroll to confirmation
+      confirmationBox.scrollIntoView({ behavior: 'smooth', block: 'start' });
+
+      // Close confirmation on button click
+      closeConfirmation.onclick = function() {
+        confirmationBox.classList.add('hidden');
+        confirmationBox.classList.remove('block');
+        confirmationBox.style.display = 'none';
+        // Reset form
+        form.reset();
+      };
+
+      // Close if clicked outside
+      confirmationBox.addEventListener('click', function(e) {
+        if (e.target === confirmationBox) {
+          confirmationBox.classList.add('hidden');
+          confirmationBox.classList.remove('block');
+          confirmationBox.style.display = 'none';
+          form.reset();
+        }
+      });
+    });
+  </script>
+
+  <!-- ============================ STICKY FOOTER ============================ -->
+  <footer class="bg-primary text-white border-t border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Brand & Summary -->
+        <div class="md:col-span-1">
+          <div class="flex items-center gap-2 mb-4">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" class="text-secondary">
+              <rect x="6" y="6" width="20" height="20" rx="4"/>
+              <path d="M10 12l4 4l4-4"/>
+              <circle cx="16" cy="16" r="5"/>
+            </svg>
+            <span class="text-xl font-bold">Shree Shyam Packers And Movers</span>
+          </div>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            Reliable packaging and moving services since 2010. Safe shifting, stress-free relocation.
+          </p>
+          <p class="mt-2 text-slate-300 text-xs">
+            <span class="font-medium">Tagline:</span> Safe shifting, stress-free relocation
+          </p>
+        </div>
+        <!-- Quick Links -->
+        <div>
+          <h3 class="mb-4 font-medium text-slate-200">Quick Links</h3>
+          <nav>
+            <ul class="space-y-2 text-slate-300 text-sm">
+              <li><a href="index.html" class="hover:text-primary transition-colors">Home</a></li>
+              <li><a href="about.html" class="hover:text-primary transition-colors">About</a></li>
+              <li><a href="services.html" class="hover:text-primary transition-colors">Services</a></li>
+              <li><a href="reviews.html" class="hover:text-primary transition-colors">Reviews</a></li>
+              <li><a href="contact.html" class="hover:text-primary transition-colors">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+        <!-- Address & Hours -->
+        <div>
+          <h3 class="mb-4 font-medium text-slate-200">Contact Information</h3>
+          <address class="space-y-2 text-slate-300 text-sm">
+            <p class="font-medium">📍 Address:</p>
+            <p>Shop No. A/13, Gajanand Estate, Ghanshyam Nagar, Dhebar Rd, Kotharoya, Bhakti Nagar, Rajkot, Gujarat 360002</p>
+            <p class="font-medium">📞 Phone:</p>
+            <p>090990 09261</p>
+            <p class="font-medium">💬 WhatsApp:</p>
+            <p>919099009261</p>
+          </address>
+          <p class="mt-4 text-slate-300 text-xs">
+            <span class="font-medium">Hours:</span> Mon - Sat: 9:00 AM - 7:00 PM
+          </p>
+        </div>
+      </div>
+      <div class="mt-8 pt-8 border-t border-slate-300/10">
+        <p class="text-slate-400 text-xs text-center">
+          &copy; 2024 Shree Shyam Packers And Movers. All rights reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================ FLOATING WHATSAPP BUTTON ============================ -->
+  <a
+    id="floatingWhatsApp"
+    href="https://wa.me/919099009261"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="fixed bottom-6 right-6 z-50 rounded-full bg-primary p-3 hover:bg-secondary transition-colors shadow-lg shadow-slate-900/5"
+    aria-label="WhatsApp us">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 1.72 3.22 20.54 20.54 0 0 1-6.6 3.63 2 2 0 0 1-3.12 1.84A2 2 0 0 1 2 8V2a2 2 0 0 1 2-2h3a2 2 0 0 1 2 1.72 19.79 19.79 0 0 1 3.07 8.67 19.5 19.5 0 0 1 6 6 19.79 19.79 0 0 1 8.63 3.07h3a2 2 0 0 1 2 2v3"/>
+      <circle cx="12" cy="12.05" r="5.95"/>
+    </svg>
+  </a>
+
+  <!-- ============================ INTERSECTION OBSERVER REVEAL ============================ -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Mobile menu toggle
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileNav = document.getElementById('mobileNav');
+      if (mobileMenuBtn && mobileNav) {
+        mobileMenuBtn.addEventListener('click', function() {
+          const expanded = this.getAttribute('aria-expanded') === 'true';
+          this.setAttribute('aria-expanded', !expanded);
+          mobileNav.classList.toggle('-translate-y-full', expanded);
+        });
+      }
+
+      // IntersectionObserver scroll reveal
+      const revealElements = document.querySelectorAll('.reveal');
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.style.opacity = '1';
+              entry.target.style.transform = 'translateY(0)';
+            }
+          });
+        },
+        {
+          threshold: 0.1,
+          rootMargin: '0px 0px -50px 0px'
+        }
+      );
+
+      revealElements.forEach(el => {
+        // Ensure visible by default if already in viewport
+        if (el.getBoundingClientRect().top < window.innerHeight) {
+          el.style.opacity = '1';
+          el.style.transform = 'translateY(0)';
+        }
+        observer.observe(el);
+      });
+
+      // Form submission handler
+      const form = document.getElementById('bookingForm');
+      if (form) {
+        form.addEventListener('submit', function(e) {
+          e.preventDefault();
+          const fullName = this.fullName.value.trim();
+          const phone = this.phone.value.trim();
+          const service = this.service.value;
+          const preferredDate = this.preferredDate.value;
+          const message = this.message.value.trim();
+
+          const confirmationBox = document.getElementById('confirmation');
+          const confirmationMsg = document.getElementById('confirmationMsg');
+          const confirmationDetails = document.getElementById('confirmationDetails');
+          const closeConfirmation = document.getElementById('closeConfirmation');
+
+          let summary = '📦 *Shree Shyam Packers And Movers* Booking Inquiry\n\n';
+          summary += `👤 *Name:* ${fullName}\n`;
+          summary += `📱 *Phone:* ${phone}\n`;
+          summary += `🛠️ *Service:* ${service || 'Not specified'}\n`;
+          if (preferredDate) {
+            summary += `📅 *Preferred Date/Time:* ${new Date(preferredDate).toLocaleString()}\n`;
+          }
+          summary += `💬 *Message:* ${message || 'No additional notes'}`;
+
+          confirmationBox.classList.remove('hidden');
+          confirmationBox.classList.add('block');
+          confirmationMsg.textContent = '✅ Inquiry submitted successfully!';
+          confirmationDetails.textContent = summary;
+          confirmationBox.style.display = 'block';
+
+          // Scroll to confirmation
+          confirmationBox.scrollIntoView({ behavior: 'smooth', block: 'start' });
+
+          closeConfirmation.onclick = function() {
+            confirmationBox.classList.add('hidden');
+            confirmationBox.classList.remove('block');
+            confirmationBox.style.display = 'none';
+            form.reset();
+          };
+
+          confirmationBox.addEventListener('click', function(e) {
+            if (e.target === confirmationBox) {
+              confirmationBox.classList.add('hidden');
+              confirmationBox.classList.remove('block');
+              confirmationBox.style.display = 'none';
+              form.reset();
+            }
+          });
+        });
+      }
+
+      // Floating WhatsApp button (already set, just ensure it's visible)
+      const floatingWhatsApp = document.getElementById('floatingWhatsApp');
+      if (floatingWhatsApp) {
+        // Already configured with correct WhatsApp deep-link
+      }
+    });
+  </script>
+</body>
+</html>

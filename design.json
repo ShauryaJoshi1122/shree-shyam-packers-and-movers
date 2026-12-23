@@ -1,0 +1,48 @@
+{
+  "niche": "packaging_movers",
+  "tone": "reliable, efficient, trustworthy",
+  "tagline": "Safe shifting, stress-free relocation",
+  "primary_hex": "#1F2937",
+  "secondary_hex": "#F59E0B",
+  "accent_hex": "#EF4444",
+  "surface_hex": "#F8FAFC",
+  "ink_hex": "#0F172A",
+  "heading_font": "Outfit",
+  "body_font": "Plus Jakarta Sans",
+  "border_radius": "rounded-2xl",
+  "shadow_style": "shadow-lg shadow-slate-900/5",
+  "brand_initials": "SS",
+  "services": [
+    {
+      "name": "Home Shifting",
+      "short": "Complete household relocation with professional packing and unpacking.",
+      "benefit": "Zero damage to belongings and time-saving convenience."
+    },
+    {
+      "name": "Office Relocation",
+      "short": "Secure transfer of office equipment, files, and furniture to new premises.",
+      "benefit": "Minimal downtime and seamless business continuity."
+    },
+    {
+      "name": "Packing & Unpacking",
+      "short": "Expert material handling using premium packing supplies for all item types.",
+      "benefit": "Maximum protection for valuables and organized setup at destination."
+    },
+    {
+      "name": "Vehicle Transport",
+      "short": "Safe door-to-door transport of cars and bikes using covered carriers.",
+      "benefit": "Damage-free delivery and peace of mind for vehicle owners."
+    },
+    {
+      "name": "Storage Solutions",
+      "short": "Secure, climate-controlled warehousing for short or long-term needs.",
+      "benefit": "Safe storage with 24/7 surveillance and easy access."
+    },
+    {
+      "name": "Local Shifting",
+      "short": "Efficient moving services within Rajkot and nearby areas with prompt execution.",
+      "benefit": "Quick, affordable relocation with experienced staff handling."
+    }
+  ],
+  "business_hours": "Mon - Sat: 9:00 AM - 7:00 PM"
+}
